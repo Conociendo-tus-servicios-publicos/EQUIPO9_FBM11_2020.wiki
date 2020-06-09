@@ -5,6 +5,6 @@
 * Elian Joel Ruiz Callejas 
 * Juan Diego Valencia Osorno
 
-## Diagrma de pescado
-* 
+## Diagrama de pescado
+
  
