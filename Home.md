@@ -15,7 +15,7 @@ Con la plataforma que desarrollemos se les notificará a los ciudadanos de ciert
 
 ## Declaración de interesados:
 ### Personas que usaran el sistemas: 
-** Personas comunes.
+* Personas comunes.
 * Administradores del sistema.
 ### Personas interesadas  en el sistema:
 * Hackers.
