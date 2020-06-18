@@ -1,9 +1,9 @@
 # Conociendo Tus Servicios Públicos
 ## Integrantes Del Proyecto:
-* Karen Sofia Alarcon Correa
-* Federico Castrillon Sanchez
-* Elian Joel Ruiz Callejas 
-* Juan Diego Valencia Osorno
+* Karen Sofia Alarcon Correa.
+* Federico Castrillon Sanchez.
+* Elian Joel Ruiz Callejas. 
+* Juan Diego Valencia Osorno.
 
 
 ## Diagrama de pescado:
@@ -25,6 +25,8 @@ Con la plataforma que desarrollemos se les notificará a los ciudadanos de ciert
 * Empresas públicas de Medellín.
 ### Entidades: 
 * Empresas de servicios  públicas.
-* Politecnico jaime isaza cadavid.
+* Politécnico Jaime Isaza Cadavid.
  
+## Visión del producto:
+Es una plataforma para los ciudadanos que tienen  problemas en los  servicios públicos, ya sea por la pérdida de estos temporalmente o daños más internos , esta se llama Falencias de Servicios Públicos en la Zona Noroccidental, es una página web que permite estar informado sobre el estado de los servicios públicos en dicha zona, en que horario estos se pueden ir, y la causa del ¿por qué?, a diferencia de empresas como EPM, la cual es una empresa que muy poca veces avisa o habla sobre la pérdida temporal de estos, nuestra plataforma permite ahorrar tiempo y previene a los ciudadanos, para que estén siempre al tanto de dichos problemas.
 
