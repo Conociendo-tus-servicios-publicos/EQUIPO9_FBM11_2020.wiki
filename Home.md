@@ -1,14 +1,3 @@
-# Conociendo Tus Servicios Públicos
-## Integrantes Del Proyecto:
-* Karen Sofia Alarcon Correa.
-* Federico Castrillon Sanchez.
-* Elian Joel Ruiz Callejas. 
-* Juan Diego Valencia Osorno.
-
-
-## Diagrama de pescado:
-![](http://juanperezu.com/FBM11/09/diagramadepescado09.png)
- 
 
 ## Declaración de la situación:
 Nuestro producto se creó a base de la problemática y la falta de  información sobre las falencias de los servicios públicos ya sea como agua o energía, debido a que muchas personas no consultan, no se informan, o sencillamente no se dan cuenta, ya que entidades como la empresa EPM, responsable de estos servicios, no dan un comunicado, aviso o advertencia, sobre dichos altercados, causando de por sí diversos perjuicios para diferentes familias de la Zona Noroccidental.
