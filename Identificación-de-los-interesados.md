@@ -1,5 +1,5 @@
 # Declaración de interesados:
-### Personas que usaran el sistemas: 
+### Personas que usaran el sistema: 
 * Personas comunes.
 * Administradores del sistema.
 ### Personas interesadas  en el sistema:
