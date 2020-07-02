@@ -1,2 +1,2 @@
 # Diagrama de pescado:
-![](http://juanperezu.com/FBM11/09/diagramadepescado09.png)
+![](https://i.ibb.co/TP7w7nx/diagrama-de-pescado-corregido.png)
