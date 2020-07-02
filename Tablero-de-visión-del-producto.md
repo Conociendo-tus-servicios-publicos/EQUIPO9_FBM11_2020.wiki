@@ -1,2 +1,2 @@
 # Tablero visión del producto:
-![](https://i.ibb.co/SRW4rDN/vision-del-procuto-corregida.png)
+![](https://i.ibb.co/kJLKqdp/vision-p-correction.png)
