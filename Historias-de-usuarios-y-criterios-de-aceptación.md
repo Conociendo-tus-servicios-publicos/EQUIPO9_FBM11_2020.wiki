@@ -1,1 +1,1 @@
-# HISTORIA DE USUARIOS Y CRITERIOS DE ACEPTACIÓN
+# Historias de usuarios y criterios de aceptación
