@@ -2,9 +2,9 @@
 ### Personas que usaran el sistema: 
 * Personas comunes.
 * Administradores del sistema.
+* Empresas públicas de Medellín.
 ### Personas interesadas  en el sistema:
 * Hackers.
-* Empresas públicas de Medellín.
 ### Entidades: 
 * Empresas de servicios  públicas.
 * Politécnico Jaime Isaza Cadavid.
