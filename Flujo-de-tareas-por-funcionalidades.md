@@ -1,2 +1,2 @@
 # Flujo de tareas por funcionalidades
-![](https://i.ibb.co/PcDYcDh/flujo-de-usuarios.png)
+![](https://i.ibb.co/M7DqVgW/fffta.png)
