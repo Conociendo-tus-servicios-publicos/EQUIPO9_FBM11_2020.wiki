@@ -1,5 +1,7 @@
 # Prototipo de baja fidelidad
-![](https://i.ibb.co/zGL9tTr/Whats-App-Image-2020-07-21-at-3-43-40-PM.jpg)
-![](https://i.ibb.co/xq39HGw/Whats-App-Image-2020-07-21-at-3-50-25-PM.jpg)
-![](https://i.ibb.co/r5MJZYX/dav.jpg)
-![](https://i.ibb.co/dLfdYtV/Whats-App-Image-2020-07-21-at-3-43-40-PM-1.jpg)
+![](https://i.ibb.co/gzT4bH7/1.png)
+![](https://i.ibb.co/h9nY3cM/2.png)
+![](https://i.ibb.co/vjdwkXd/3.png)
+![](https://i.ibb.co/02Jj3Qk/4.png)
+![](https://i.ibb.co/SxG3JRs/5.png)
+![](https://i.ibb.co/N2YZvzN/6.png)
