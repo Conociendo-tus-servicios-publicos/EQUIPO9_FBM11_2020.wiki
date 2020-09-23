@@ -1,2 +1,2 @@
 # Mapa de historia de usuarios
-![](https://i.ibb.co/QM1FM2W/ADADADAD.png)
+![](https://i.ibb.co/X3bfrzv/ADADADAD.png)
