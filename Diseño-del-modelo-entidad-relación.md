@@ -1,1 +1,1 @@
-![](https://i.ibb.co/GPWhNR6/modelo-entidad-relacion2.png)
+![](https://i.ibb.co/hB0r0HJ/entidad-relacion-equipo9.png)
