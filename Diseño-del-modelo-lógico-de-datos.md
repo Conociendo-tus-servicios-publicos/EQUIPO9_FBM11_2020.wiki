@@ -1,1 +1,1 @@
-![](https://i.ibb.co/4SdkPL1/IMG-20200915-WA0130.jpg)
+![](https://i.ibb.co/C2LSwzq/modelo-logico.png)
